@@ -39,7 +39,10 @@ I will document each major installation stage, explain the commands used, and re
 - [x] Identified internal NVMe SSD
 - [x] Created GPT partition table
 - [x] Created EFI and root partitions
-- [ ] Format partitions
+- [x] Format partitions
+- [x] Configured wireless networking
+- [x] Verified internet connectivity
+- [x] Synchronized system clock
 - [ ] Install Gentoo Stage 3
 - [ ] Configure Linux kernel
 - [ ] Install bootloader
